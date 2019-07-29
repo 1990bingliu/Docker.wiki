@@ -56,3 +56,29 @@ sudo apt-get install docker-engine
 sudo systemctl enable docker
 sudo systemctl start docker
 ```
+
+## ubuntu 下安装docker-ce
+1. 更新源，安装依赖
+```
+sudo apt-get update
+sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
+```
+2. 添加阿里的GPGkey 
+```
+curl -fsSL http://mirrors.aliyun.com/docker-ce/linux/ubuntu/gpg | sudo apt-key add -
+```
+
+3. 添加国阿里的安装源
+```
+sudo add-apt-repository "deb [arch=amd64] http://mirrors.aliyun.com/docker-ce/linux/ubuntu $(lsb_release -cs) stable"
+
+sudo apt-get update
+```
+
+4. 开始安装docker ce
+```
+sudo apt-get install docker-ce
+```
+查看当前 docker的可安装版本 `apt-get madison docker-ce`
+
+定本安装可这样 `sudo apt-get install docker-ce=17.06.2~ce-0~ubuntu`
