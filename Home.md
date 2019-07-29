@@ -87,3 +87,12 @@ sudo apt-get install docker-ce
 ```
 sudo docker run hello-world
 ```
+
+6. 镜像加速
+国内网络拉取 Docker 镜像十分缓慢，可配置国内镜像源
+新版的Docker使用 `/etc/docker/daemon.json`
+```
+{
+  "registry-mirrors": ["http://hub-mirror.c.163.com"]
+}
+```
