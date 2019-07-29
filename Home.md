@@ -82,3 +82,5 @@ sudo apt-get install docker-ce
 查看当前 docker的可安装版本 `apt-get madison docker-ce`
 
 定本安装可这样 `sudo apt-get install docker-ce=17.06.2~ce-0~ubuntu`
+
+5. 
