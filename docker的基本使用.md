@@ -55,7 +55,12 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 c54cdce82c14        ubuntu:15.10        "/bin/sh -c 'while t…"   11 minutes ago      Up 11 minutes                           keen_driscoll
 f9f655263b85        ubuntu:16.04        "/bin/bash"              21 minutes ago      Up 21 minutes                           reverent_sutherland
 ```
-#### 查看某个容器发生了什么其标准输出有内容 `docker logs `
+说明: `CONTAINER ID:容器ID`，`NAMES:自动分配的容器名称`
+
+#### 查看某个容器发生了什么其标准输出有内容 `docker logs [<CONTAINER-ID>|<NAMES>]`
 ```
 sudo docker logs c54cdce82c14
 ```
+可用id，也可以用name
+
+#### 停止容器 `docker stop [<CONTAINER-ID>|<NAMES>]`
