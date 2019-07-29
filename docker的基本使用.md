@@ -45,6 +45,7 @@ ctrl+alt+t 打开一个新终端
 docker run -d ubuntu:15.10 /bin/sh -c "while true; do echo hello world; sleep 1; done"
 c54cdce82c149bdf18ef6b53a0b1fb126f8622074b1eb2a9a738761232b9d44a
 ```
+参数 `-d` 后台运行
 返回的`c54cdce82c1~` 为容器id，可以通过这个id查看容器发生了什么.
 
 ### docker容器的相关操作
