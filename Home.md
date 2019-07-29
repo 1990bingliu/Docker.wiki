@@ -1,4 +1,19 @@
-Ubuntu 16.04 安装 Docker
+## 关于ubuntu下的`docker` `docker.io` `docker-engine`
+docker docker-engine docker.io 都是旧的版本，现在docker分为docker-ce社区版（免费）、docker-ee企业版（收费）
+
+2017年的3月1号之后，Docker的版本命名开始发生变化，同时将CE版本和EE版本进行分开。
+
+区别如下：
+Docker社区版（CE）：为了开发人员或小团队创建基于容器的应用,与团队成员分享和自动化的开发管道。docker-ce提供了简单的安装和快速的安装，以便可以立即开始开发。docker-ce集成和优化，基础设施。（免费） 
+
+Docker企业版（EE）：专为企业的发展和IT团队建立谁。docker-ee为企业提供最安全的容器平台，以应用为中心的平台。（付费）
+
+具体参考docker官方： 
+
+https://www.docker.com/community-edition
+
+
+## Ubuntu 16.04 安装 Docker
 
 1.选择国内的云服务商，这里选择阿里云为例
 ```
